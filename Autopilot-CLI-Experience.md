@@ -1,65 +1,67 @@
 This doc tracks issues and improvements related to the standalone Autopilot CLI and Autopilot Plugin. It also describes the process for migrating existing users of the Autopilot CLI to the Autopilot Plugin. 
 
-Autopilot CLI
+### Autopilot CLI Issues and improvements
+
+**Autopilot Plugin**
 Issues and improvements
-Autopilot Plugin
-Issues and improvements
-twilio autopilot:create
-twilio autopilot:list
-twilio autopilot:update
-twilio autopilot:delete
-twilio autopilot:export
-twilio autopilot:simulate
-twilio autopilot:import [TYPE]
+* twilio autopilot:create
+* twilio autopilot:list
+* twilio autopilot:update
+* twilio autopilot:delete
+* twilio autopilot:export
+* twilio autopilot:simulate
+* twilio autopilot:import [TYPE]
+
 New commands
-twilio autopilot:tasks:COMMAND
-twilio autopilot:fields:COMMAND
-twilio autopilot:fieldtypes:COMMAND
-twilio autopilot:queries:COMMAND
-twilio autopilot:webhooks:COMMAND
-twilio autopilot:modelbuilds:COMMAND
+* twilio autopilot:tasks:COMMAND
+* twilio autopilot:fields:COMMAND
+* twilio autopilot:fieldtypes:COMMAND
+* twilio autopilot:queries:COMMAND
+* twilio autopilot:webhooks:COMMAND
+* twilio autopilot:modelbuilds:COMMAND
+
 Autopilot Plugin vs Twilio CLI’s native Autopilot commands
 
-Once the Autopilot Plugin is ready, we will promote it over the standalone Autopilot CLI as the preferred way to use Autopilot in the command line interface. 
-We will deprecate the standalone Autopilot CLI once all users have moved over to the plugin. 
-The standalone Autopilot CLI will be on maintenance mode. We’ll ensure existing commands work as expected but won’t add new commands or enhance existing commands, aside from the improvements listed in this doc. 
-We’ll add a message to the output of every command in the Autopilot CLI strongly recommending using the Autopilot Plugin.
-New commands and enhancements to existing commands will only be rolled out to the Autopilot Plugin.
-Autopilot CLI
-Issues and improvements
+* Once the Autopilot Plugin is ready, we will promote it over the standalone Autopilot CLI as the preferred way to use Autopilot in the command line interface. 
+* We will deprecate the standalone Autopilot CLI once all users have moved over to the plugin. 
+* The standalone Autopilot CLI will be on maintenance mode. We’ll ensure existing commands work as expected but won’t add new commands or enhance existing commands, aside from the improvements listed in this doc. 
+* We’ll add a message to the output of every command in the Autopilot CLI strongly recommending using the Autopilot Plugin.
+* New commands and enhancements to existing commands will only be rolled out to the Autopilot Plugin.
+* Autopilot CLI
 
-ta init --account <account-sid> --token <auth-token> [--credentials <name>]
+**Issues and improvements**
 
-Fix https://github.com/twilio/autopilot-cli/issues/23 
+* ta init --account <account-sid> --token <auth-token> [--credentials <name>]
 
-ta list [--credentials <name>]
+* Fix https://github.com/twilio/autopilot-cli/issues/23 
 
-ta create [--schema <file>] [--credentials <profile-name>]
+* ta list [--credentials <name>]
 
-ta update --schema <file> [--credentials <name>]
+* ta create [--schema <file>] [--credentials <profile-name>]
 
-Fix https://github.com/twilio/autopilot-cli/issues/24
+* ta update --schema <file> [--credentials <name>]
 
-ta delete --assistant <assistant-sid> [--credentials <name>]
+* Fix https://github.com/twilio/autopilot-cli/issues/24
 
+* ta delete --assistant <assistant-sid> [--credentials <name>]
 
-ta export --assistant <assistant-sid> [--credentials <name>]
+* ta export --assistant <assistant-sid> [--credentials <name>]
 
-Fix https://github.com/twilio/autopilot-cli/issues/26 
+* Fix https://github.com/twilio/autopilot-cli/issues/26 
 
-ta import --dfbackup <dialogflow-backup-zip-file> --dfagent <dialogflow-agent-name> [--credentials <name>]
-  OR
-ta import dialogflow --dfbackup <dialogflow-backup-zip-file> --dfagent <dialogflow-agent-name> [--credentials <name>]
+* ta import --dfbackup <dialogflow-backup-zip-file> --dfagent <dialogflow-agent-name> [--credentials <name>]
+*   OR
+* ta import dialogflow --dfbackup <dialogflow-backup-zip-file> --dfagent <dialogflow-agent-name> [--credentials <name>]
 
-ta import alexa --model <alexa-interaction-model-file> [--redirectURL <alexa-back-end-hanlder-url>] [--credentials <name>]
+* ta import alexa --model <alexa-interaction-model-file> [--redirectURL <alexa-back-end-hanlder-url>] [--credentials <name>]
 
-ta simulate --assistant <assistant-sid> --text <user-text-input> [--credentials <name>]
+* ta simulate --assistant <assistant-sid> --text <user-text-input> [--credentials <name>]
 
-ta field --assistant <assistant-sid> --field <field-type-sid or field-type-unique-name> --csv <csv-file> [--credentials <name>]
-Fix - https://github.com/twilio/autopilot-cli/issues/27 
+* ta field --assistant <assistant-sid> --field <field-type-sid or field-type-unique-name> --csv <csv-file> [--credentials <name>]
+* Fix - https://github.com/twilio/autopilot-cli/issues/27 
 
-Autopilot Plugin
-Issues and improvements
+### Autopilot Plugin Issues and improvements
+
 twilio autopilot:create
 
 OPTIONS
